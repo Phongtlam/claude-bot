@@ -3,7 +3,23 @@
     "allow": [
       "Bash(claude:*)",
       "mcp__webhook__reply",
-      "Bash(git:*)"
+      "Bash(git:*)",
+      "Skill(imessage:configure)",
+      "Bash(sqlite3:*)",
+      "Skill(imessage:access)",
+      "Bash(defaults read:*)",
+      "mcp__plugin_imessage_imessage__reply",
+      "Bash(grep -v \"^$\")",
+      "Bash(sips -s format jpeg /var/folders/jv/3tq9k2ys06bddxsp_4d4tf5c0000gp/T/com.apple.imagent/TemporaryItems/2E49352D-11D7-4CD6-B8C1-64F029D8FD4B/0/IMG_6082.HEIC --out /tmp/watch_img.jpg --resampleWidth 800)",
+      "mcp__plugin_imessage_imessage__chat_messages",
+      "Bash(find /Users/phonglam -path */plugin*imessage* -name *.js -o -path */imessage*plugin* -name *.js)",
+      "Bash(find /Users/phonglam/.claude -name *.js)",
+      "WebSearch",
+      "Skill(schedule)",
+      "WebFetch(domain:x.com)",
+      "WebFetch(domain:www.reddit.com)",
+      "Skill(update-config)",
+      "Bash(sips:*)"
     ]
   },
   "enableAllProjectMcpServers": true,
